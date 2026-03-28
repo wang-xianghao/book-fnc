@@ -1,11 +1,13 @@
 ## Exercise 1.1.1
 
 **(a)** We can divide the range $[1/2,4]$ into the following ones:
+* $[1/2,1) = [1,2)\times 2^{-1}$
 * $[1,2) = [1,2)\times 2^0$
 * $[2,4) = [1,2]\times 2^1$
 * $\{4\}=\{1\times 2^2\}$
 
-The first two ranges have $2^d$ elements each, while the third contains a single element. Thus, there are $2^{d+1}+1$ elements of $\mathbb{F}$ in the range $[1/2,4]$.
+The first three ranges have $2^d$ elements each, while the last contains a single element. Thus, there are $3\times2^d+1$ elements of $\mathbb{F}$ in the range $[1/2,4]$. Wtih $d=4$, there are $49$ elements.
+
 
 **(b)** The real number $1/10$ is in the range $[1/16,1/8) = [1,2)\times 2^{-4}$. We know the significand ${1+f\approx 0.1 \div 2^{-4}}$, so $f\approx0.6$. From multiples of $1/{2^d}=1/16$, we find $9/16$ and $10/16$ next to $0.6$. Since $|9/16-0.6|=0.0375$ and $|10/16-0.6|=0.025$, we get $(1+10/16)\times 2^{-4}$.
 
